@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T01:00:48Z",
+  "updatedAt": "2026-12-22T03:28:58Z",
   "packs": [
     {
       "id": "blistax-26-3",
       "name": "Blistax Server 26.3",
       "minecraftVersion": "26.3",
       "loader": "neoforge",
-      "manifestVersion": "1.6",
-      "changelog": "Modpack Blistax Server 26.3 v1.6",
+      "manifestVersion": "1.7",
+      "changelog": "Fix trenes de Create (movimiento fluido y recolocacion en servidor)",
       "mods": [
         {
           "id": "entity-model-features",
@@ -833,10 +833,10 @@
         {
           "id": "servercrashfixes",
           "name": "Server Crash Fixes (Curios & Create)",
-          "fileName": "server-crash-fixes-1.0.0.jar",
-          "sha256": "7d96cae00d5257497ad682915e1dab02a3703a61e77a1d077f61dbacb20e7b02",
-          "size": 17551,
-          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.6/server-crash-fixes-1.0.0.jar",
+          "fileName": "server-crash-fixes-1.1.0.jar",
+          "sha256": "4f1aaa8d89a97f58ba3fb5c3fe12b031308a720166f5bd6391aa4470f650ee14",
+          "size": 23602,
+          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.7/server-crash-fixes-1.1.0.jar",
           "source": "github_release",
           "required": true
         },
