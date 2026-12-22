@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T00:52:32Z",
+  "updatedAt": "2026-12-22T01:00:48Z",
   "packs": [
     {
       "id": "blistax-26-3",
       "name": "Blistax Server 26.3",
       "minecraftVersion": "26.3",
       "loader": "neoforge",
-      "manifestVersion": "1.0.0",
-      "changelog": "Lanzamiento inicial del servidor 26.3",
+      "manifestVersion": "1.6",
+      "changelog": "Modpack Blistax Server 26.3 v1.6",
       "mods": [
         {
           "id": "entity-model-features",
@@ -46,7 +46,7 @@
           "fileName": "alcocraft-1.3.7-mc26.3-neoforge.jar",
           "sha256": "abfb68b8397023601d843e152a5668cb8bbf9954d9b081cd53eb16316d4f34f8",
           "size": 473784,
-          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.0.0/alcocraft-1.3.7-mc26.3-neoforge.jar",
+          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.6/alcocraft-1.3.7-mc26.3-neoforge.jar",
           "source": "github_release",
           "required": true
         },
@@ -276,7 +276,7 @@
           "fileName": "createnuclear-2.0.2+26.3-neoforge.jar",
           "sha256": "037319bd6fb40be68979c3ddeca95011a4177422a8fa7feb3fe72ab87d2961e1",
           "size": 8435553,
-          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.0.0/createnuclear-2.0.2+26.3-neoforge.jar",
+          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.6/createnuclear-2.0.2+26.3-neoforge.jar",
           "source": "github_release",
           "required": true
         },
@@ -286,7 +286,7 @@
           "fileName": "create-adapted-26.3-1.31-public-external-assets.jar",
           "sha256": "acba57d98a59cbe9c48b6d3c75525b49215329673a0e0ad5649aee45a2d7b325",
           "size": 11873484,
-          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.0.0/create-adapted-26.3-1.31-public-external-assets.jar",
+          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.6/create-adapted-26.3-1.31-public-external-assets.jar",
           "source": "github_release",
           "required": true
         },
@@ -496,7 +496,7 @@
           "fileName": "immersive_aircraft-neoforge-1.7.0+26.3.jar",
           "sha256": "6e5606596bac3f68455b515b86ee8310c53bbe2fbff3520f3a43041d81cb9c04",
           "size": 2564896,
-          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.0.0/immersive_aircraft-neoforge-1.7.0+26.3.jar",
+          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.6/immersive_aircraft-neoforge-1.7.0+26.3.jar",
           "source": "github_release",
           "required": true
         },
@@ -526,7 +526,7 @@
           "fileName": "inventorymanagement-neoforge-2.0.3+26.3.jar",
           "sha256": "71a2bd0b259bf33bb7c4ef062a0de015a7407fade2a60d97d88912d1b0fbff1e",
           "size": 975622,
-          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.0.0/inventorymanagement-neoforge-2.0.3+26.3.jar",
+          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.6/inventorymanagement-neoforge-2.0.3+26.3.jar",
           "source": "github_release",
           "required": true
         },
@@ -726,7 +726,7 @@
           "fileName": "prehistoricwilds-neoforge-1.21.11-26.3-1.0.0.jar",
           "sha256": "a7b834cb6c39c45abd5dc38e675a7e8d886fb316bf75f556fedf2fed24836e10",
           "size": 3890939,
-          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.0.0/prehistoricwilds-neoforge-1.21.11-26.3-1.0.0.jar",
+          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.6/prehistoricwilds-neoforge-1.21.11-26.3-1.0.0.jar",
           "source": "github_release",
           "required": true
         },
@@ -836,7 +836,7 @@
           "fileName": "server-crash-fixes-1.0.0.jar",
           "sha256": "7d96cae00d5257497ad682915e1dab02a3703a61e77a1d077f61dbacb20e7b02",
           "size": 17551,
-          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.0.0/server-crash-fixes-1.0.0.jar",
+          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.6/server-crash-fixes-1.0.0.jar",
           "source": "github_release",
           "required": true
         },
@@ -886,7 +886,7 @@
           "fileName": "SkyVillages-1.0.8-26.3-neoforge-release.jar",
           "sha256": "f673256d3281a427631926266e1e2f93c7824b517dd9b8a6ed106c383908d889",
           "size": 256204,
-          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.0.0/SkyVillages-1.0.8-26.3-neoforge-release.jar",
+          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.6/SkyVillages-1.0.8-26.3-neoforge-release.jar",
           "source": "github_release",
           "required": true
         },
@@ -896,7 +896,7 @@
           "fileName": "skywyrms-2.0.8-neoforge-26.3.jar",
           "sha256": "d20917341dd93d69c23abe0dd3d5b28048070035acd05e615d377ee12518da4b",
           "size": 12720966,
-          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.0.0/skywyrms-2.0.8-neoforge-26.3.jar",
+          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.6/skywyrms-2.0.8-neoforge-26.3.jar",
           "source": "github_release",
           "required": true
         },
@@ -986,7 +986,7 @@
           "fileName": "twilightforest-26.3.0-4.11.4066-universal.jar",
           "sha256": "8851323177e89e1d63572297700238728f27fa46d192e0d8fab13af265cd36f0",
           "size": 26389045,
-          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.0.0/twilightforest-26.3.0-4.11.4066-universal.jar",
+          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.6/twilightforest-26.3.0-4.11.4066-universal.jar",
           "source": "github_release",
           "required": true
         },
@@ -1026,7 +1026,7 @@
           "fileName": "unbound-neoforge-26.3-0.18.3.jar",
           "sha256": "639e21480f3759613423020b100fab744e8d1e7e24bb81a57d7fbda08d5fdab3",
           "size": 40515251,
-          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.0.0/unbound-neoforge-26.3-0.18.3.jar",
+          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.6/unbound-neoforge-26.3-0.18.3.jar",
           "source": "github_release",
           "required": true
         },
@@ -1056,7 +1056,7 @@
           "fileName": "world-bosses-neoforge-26.3-2.1.0.jar",
           "sha256": "cfb751b4db9761d2106c81a1eddd83a6cffc94641aefece1e5479036f2042403",
           "size": 2198206,
-          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.0.0/world-bosses-neoforge-26.3-2.1.0.jar",
+          "url": "https://github.com/Blistax0/Blistax-DownloaderRelease/releases/download/v1.6/world-bosses-neoforge-26.3-2.1.0.jar",
           "source": "github_release",
           "required": true
         },
